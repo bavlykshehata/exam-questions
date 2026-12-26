@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "examId": "exam-2026-283",
+  "title": "دراسية",
+  "competitionId": "",
+  "stageId": "stg-04",
+  "stageIds": [
+    "stg-04",
+    "stg-03",
+    "stg-gs7un-avtd",
+    "stg-gszli-8zcu",
+    "stg-gsk9k-6csy",
+    "stg-gt4sc-1d6a",
+    "stg-gt8x8-bnxc"
+  ],
+  "version": 2,
+  "questionsCount": 2,
+  "updatedAt": "2026-12-26T22:55:54.079Z",
+  "questions": [
+    {
+      "id": "q-my3ukngj",
+      "type": "single_choice",
+      "prompt": "من هو يهوا",
+      "points": 10,
+      "order": 1,
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "الله"
+        },
+        {
+          "id": "opt-2",
+          "text": "يسوع"
+        },
+        {
+          "id": "opt-3",
+          "text": "يشوع"
+        }
+      ]
+    },
+    {
+      "id": "q-my3ul483",
+      "type": "single_choice",
+      "prompt": "كم يوم خلق الله الكون",
+      "points": 10,
+      "order": 2,
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "5"
+        },
+        {
+          "id": "opt-2",
+          "text": "6"
+        },
+        {
+          "id": "opt-3",
+          "text": "8"
+        },
+        {
+          "id": "opt-4",
+          "text": "7"
+        }
+      ]
+    }
+  ]
+}
