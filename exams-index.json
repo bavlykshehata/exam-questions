@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26T22:58:57.495Z",
+  "exams": [
+    {
+      "id": "exam-2026-283",
+      "competitionId": "",
+      "title": "دراسية",
+      "stageId": "stg-04",
+      "stageIds": [
+        "stg-04",
+        "stg-03",
+        "stg-gs7un-avtd",
+        "stg-gszli-8zcu",
+        "stg-gsk9k-6csy",
+        "stg-gt4sc-1d6a",
+        "stg-gt8x8-bnxc"
+      ],
+      "durationMinutes": 30,
+      "shuffleQuestions": false,
+      "allowRetake": false,
+      "isCoreExam": true,
+      "prerequisiteExamId": null,
+      "passThresholdPercent": 60,
+      "showResultImmediately": true,
+      "questionsUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/87367889e39ee0f0a89846017cc479dd879a6c6d/exams/exam-2026-283/questions.json",
+      "questionsCommitSha": "87367889e39ee0f0a89846017cc479dd879a6c6d",
+      "questionsSha256": "6357fcd4f138c567685fad5c69beac14f88eb28bc820827e01818ded4f5b442c",
+      "questionsVersion": 2,
+      "questionsCount": 2,
+      "trackProgress": "off"
+    }
+  ]
+}
