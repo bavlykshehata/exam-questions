@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:12:28.671Z",
+  "updatedAt": "2026-12-28T10:24:09.382Z",
   "exams": [
     {
       "id": "exam-2026-283",
       "competitionId": "",
+      "scope": "stage",
       "title": "دراسية",
       "stageId": "stg-04",
       "stageIds": [
@@ -25,14 +26,15 @@
       "showResultImmediately": true,
       "questionsUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/87367889e39ee0f0a89846017cc479dd879a6c6d/exams/exam-2026-283/questions.json",
       "questionsCommitSha": "87367889e39ee0f0a89846017cc479dd879a6c6d",
-      "questionsSha256": "0c4fa2e8ab95ea1f608288aa3de0411618e17613949094b964f4697746b3587e",
-      "questionsVersion": 4,
+      "questionsSha256": "6357fcd4f138c567685fad5c69beac14f88eb28bc820827e01818ded4f5b442c",
+      "questionsVersion": 2,
       "questionsCount": 2,
       "trackProgress": "off"
     },
     {
       "id": "exm-my73qvgm",
       "competitionId": "cmp-xiwsg-77gm",
+      "scope": "competition",
       "title": "محفوظات",
       "stageId": "stg-01",
       "stageIds": [
@@ -61,8 +63,8 @@
       "showResultImmediately": false,
       "questionsUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/8f2c325745ee2ac39777e55ce0215f735104dcd8/exams/exm-my73qvgm/questions.json",
       "questionsCommitSha": "8f2c325745ee2ac39777e55ce0215f735104dcd8",
-      "questionsSha256": "48e32c0ce44a93345d9d1e9e9e6d11bfdf35e22f5e993d63acfb8fd62cd44b3b",
-      "questionsVersion": 7,
+      "questionsSha256": "58b9f5750addb30ef9716a781c57d61aeb5e3125f3a316b6107b20d2d72a1519",
+      "questionsVersion": 4,
       "questionsCount": 3,
       "trackProgress": "off"
     }
