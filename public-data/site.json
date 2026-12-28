@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "generatedAt": "2026-12-28T10:24:35.393Z",
+  "version": 2,
+  "generatedAt": "2026-12-28T10:27:31.957Z",
   "settings": {
     "siteName": "مهرجان الكرازة المرقسية",
     "dioceseName": "إيبارشية المنيا",
@@ -14,7 +14,7 @@
     "githubQuestionsOwner": "bavlykshehata",
     "githubQuestionsRepo": "exam-questions",
     "githubQuestionsBranch": "main",
-    "githubIndexCommitSha": "83b0e17846ed49e88ed020536d0a2d7fc52abd89",
+    "githubIndexCommitSha": "68b2fab2c5f7d5d5d71a7479ed5dab922b1a1078",
     "submissionMode": "gateway",
     "dailyQuotaTarget": 3500,
     "registrationOpen": true,
