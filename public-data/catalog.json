@@ -1,7 +1,1277 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T10:12:34.282Z",
-  "churches": [],
-  "stages": [],
-  "competitions": []
+  "generatedAt": "2026-12-28T10:24:35.393Z",
+  "churches": [
+    {
+      "id": "ch-01",
+      "name": "السيدة العذراء مريم والقديسين- دماريس",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-02",
+      "name": "الشهيد أبو فام الجندي- البرجاية",
+      "diocese": "إيبارشية المنيا",
+      "code": "ABW-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-03",
+      "name": "الشهيد مارجرجس- أبو حنس",
+      "diocese": "إيبارشية المنيا",
+      "code": "ANT-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-gf592",
+      "name": "السيدة العذراء مريم- صفط اللبن",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h20ao-juf4",
+      "name": "الشهيد مارجرجس- صفط اللبن",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG-MN",
+      "city": "لمنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h29q8-7fp2",
+      "name": "الأنبا موسى- صفط اللبن",
+      "diocese": "إيبارشية المنيا",
+      "code": "MOS-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h2lcw-a2c1",
+      "name": "الشهيد أبسخيرون القليني- الإسماعلية البحرية",
+      "diocese": "إيبارشية المنيا",
+      "code": "ABS-MN",
+      "city": "المينا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h2vge-e1op",
+      "name": "الشهيد مارجرجس- الإسماعلية القبلية",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h32cw-s7kn",
+      "name": "الشهيد مارمينا والبابا كيرلس- عزبة الإصلاح",
+      "diocese": "إيبارشية المنيا",
+      "code": "MNA-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h3b8l-g26q",
+      "name": "مذبح الأنبا صموئيل- زهرة",
+      "diocese": "إيبارشية المنيا",
+      "code": "MZB-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h3h7c-tzkk",
+      "name": "الشهيد مارجرجس- عزبة المجيدي",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h3nx9-fbxu",
+      "name": "الأنبا بولا والأنبا كاراس- بهدال",
+      "diocese": "إيبارشية المنيا",
+      "code": "PLA-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h3vxa-wguq",
+      "name": "الأمير تادرس الشطبي- دمشير",
+      "diocese": "إيبارشية المنيا",
+      "code": "TDR-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h41hp-cayg",
+      "name": "الشهيد مارجرجس- عزبة زكريا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG4-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h4934-ypf6",
+      "name": "الشهيد أبوسيفين- أدمو",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h4i7s-759k",
+      "name": "السيدة العذراء مريم- بني حسن الأشراف",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h4pcd-xpsf",
+      "name": "الشهيد مارجرجس- ههيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG5-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h4vf2-naqt",
+      "name": "الشهيد مارمينا والبابا كيرلس- عزبة مشتا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MNA2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h53w8-6z4i",
+      "name": "الشهيد ماربقطر- عسير",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRB-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h61ww-j2xx",
+      "name": "السيدة العذراء مريم ويوسف النجار- الكوم الأحمر",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN4-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h689q-vipg",
+      "name": "السيدة العذراء مريم- نزلة الفلاحين",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN5-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h6fcp-867l",
+      "name": "الشهيد أسطفانوس- الدفعة",
+      "diocese": "إيبارشية المنيا",
+      "code": "STF-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h6m45-fawr",
+      "name": "السيدة العذراء مريم ومارجرجس- الشيخ علاء",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG6-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h6qz2-5q5x",
+      "name": "السيدة العذراء مريم والملاك- عاصم",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN6-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h6x26-ikbg",
+      "name": "الملاك روفائيل- القرداحي",
+      "diocese": "إيبارشية المنيا",
+      "code": "RWF-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h76pm-al6s",
+      "name": "الأنبا إبرام- عزبة خليل باشا",
+      "diocese": "إيبارشية المنيا",
+      "code": "ABR-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h7blp-k37o",
+      "name": "مارمرقس- سليم باشا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRQ-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h7lr9-4yo1",
+      "name": "الأنبا أنطونيوس- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "ANT2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h7rqd-h004",
+      "name": "بيت الأنبا إبرام- بنين",
+      "diocese": "إيبارشية المنيا",
+      "code": "ABR2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h7xxq-bqxc",
+      "name": "الشهيد أبوسيفين- شلبي",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h876l-sin1",
+      "name": "الشهيد مارجرجس- شلبي",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG7-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h8cvv-przx",
+      "name": "الشهيد مارمينا والبابا كيرلس- عزبة رحمة",
+      "diocese": "إيبارشية المنيا",
+      "code": "MNA3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h8j9h-exrq",
+      "name": "الملاك وأبوسيفين- عزبة المصاص",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h932e-do9c",
+      "name": "السيدة العذراء مريم وأبوسيفين- شاهين الجديدة",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN7-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h9918-8hc5",
+      "name": "الأنبا بيشوي والأنبا بولا- شاهين الجديدة",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSH-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h9e05-sbfw",
+      "name": "القديسين أباكير و يوحنا- عزبة المصاص الجديدة",
+      "diocese": "إيبارشية المنيا",
+      "code": "JHN-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h9iv9-7nxq",
+      "name": "الأميرتادرس الشطبي- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "TDR2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h9r4a-7hsk",
+      "name": "الشهيد ماريوحنا المعمدان- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "JHN2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-h9wwn-4dga",
+      "name": "الشهيد مارجرجس- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG8-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-ha4eh-if6e",
+      "name": "الشهيد مارمرقس ( المطرانية )- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRQ2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-ha9nl-13l1",
+      "name": "إجتماع سمعان الشيخ المركزي- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "AGT-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hahcm-uhzu",
+      "name": "السيدة العذراء مريم- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN8-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-haqky-zo4v",
+      "name": "بيت الملائكة بنات كبار- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "BYT-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-haxud-dad3",
+      "name": "الشهيد مارمينا- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MNA4-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hb40n-z4fj",
+      "name": "الأنبا موسي- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MOS2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hbb36-ie9o",
+      "name": "الأنبا بولا- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "BWL-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hbh9g-x3p3",
+      "name": "الشهيدة مارينا- سكه تلة",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRN-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hbnft-973x",
+      "name": "الأنبا نوفير- عزبة بدوي",
+      "diocese": "إيبارشية المنيا",
+      "code": "NWF-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hbszb-1stv",
+      "name": "الأنبا أرسانيوس- شادي",
+      "diocese": "إيبارشية المنيا",
+      "code": "ARS-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hbzg3-nod3",
+      "name": "الأنبا رويس- كفر المنصورة",
+      "diocese": "إيبارشية المنيا",
+      "code": "RWY-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hc79e-qwwd",
+      "name": "الأنبا صموئيل- عزبة ميخائيل توما",
+      "diocese": "إيبارشية المنيا",
+      "code": "MKL-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hcce4-me3x",
+      "name": "الأم دولاجي- عزبة المصاص الجديدة",
+      "diocese": "إيبارشية المنيا",
+      "code": "AM-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hciar-sqbz",
+      "name": "بيت لمسات النور- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "BYT2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hco2b-l1iy",
+      "name": "بيت دار الفردوس لذوى الاعاقة- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "BYT3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hcwed-gl55",
+      "name": "بيت القديسة كاترين- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "KTR-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hd31j-g20w",
+      "name": "مذبح أبومقار- الاخصاص",
+      "diocese": "إيبارشية المنيا",
+      "code": "MKR-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hdbhn-e3ie",
+      "name": "الشهيدة بربارة- عزبة الخشابة",
+      "diocese": "إيبارشية المنيا",
+      "code": "BRB-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hdkk2-4aec",
+      "name": "بيت الأنبا كاراس أولاد كبار- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRS-MN",
+      "city": "المينا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hdqn7-gpsc",
+      "name": "بيت الملائكة بنات صغار- المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "BYT4-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hdwag-v0eg",
+      "name": "بيت القديس ديديموس - المنيا",
+      "diocese": "إيبارشية المنيا",
+      "code": "BYT5-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hg5ve-zrmc",
+      "name": "القديسين بطرس وبولس- العوام",
+      "diocese": "إيبارشية المنيا",
+      "code": "PTR-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hgd4n-qb4p",
+      "name": "السيدة العذراء مريم والملاك- بني مهدي",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN9-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hgij0-ql36",
+      "name": "الأنبا كاراس- أبوتلاوي",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRS2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hgo49-rk02",
+      "name": "القديس سمعان الخراز- الطوبجي",
+      "diocese": "إيبارشية المنيا",
+      "code": "SMN-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hgwhd-ooy6",
+      "name": "الشهيد مارجرجس- المطاهرة",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG9-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hh7c8-h0zu",
+      "name": "الأنبا شنودة- الحواصلية",
+      "diocese": "إيبارشية المنيا",
+      "code": "SHN-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hhivm-c0vl",
+      "name": "الأنبا تكلا- بني حماد",
+      "diocese": "إيبارشية المنيا",
+      "code": "TKL-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hhpw8-zf9i",
+      "name": "البابا كيرلس- دوار شعراوي",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRL-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hi4pr-uuim",
+      "name": "الأنبا برسوم- بني محمد سلطان",
+      "diocese": "إيبارشية المنيا",
+      "code": "BRS-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hiakf-wgts",
+      "name": "الشهيد أبانوب- الابعادية",
+      "diocese": "إيبارشية المنيا",
+      "code": "ABN-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hircb-l6qj",
+      "name": "الشهيد ماريوحنا- عكاكا",
+      "diocese": "إيبارشية المنيا",
+      "code": "JHN3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hizmt-przw",
+      "name": "الأم دولاجي- التل القبلية",
+      "diocese": "إيبارشية المنيا",
+      "code": "AM2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hj8e8-3had",
+      "name": "الأنبا بولا- كدوان",
+      "diocese": "إيبارشية المنيا",
+      "code": "BWL2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hjdug-h8mj",
+      "name": "القديسة دميانة- صادق قليني",
+      "diocese": "إيبارشية المنيا",
+      "code": "DMN-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hjl0g-zkcb",
+      "name": "الشهيد مارجرجس والأنبا توماس- عزبة المقدس",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG10-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hjr3q-s2bk",
+      "name": "الشهيد أبوسيفين- عزبة جارحي",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF4-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hjwlx-gxlk",
+      "name": "السيدة العذراء مريم- بني أحمد الشرقية",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN10-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hk44s-hpbn",
+      "name": "الملاك ميخائيل- بني أحمد الشرقية",
+      "diocese": "إيبارشية المنيا",
+      "code": "MKL2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hk9k0-ipho",
+      "name": "الشهيد أبوسيفين- بني أحمد الشرقية",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF5-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hkel4-v82v",
+      "name": "السيدة العذراء مريم ويوسف النجار- جزيرة بني أحمد",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN11-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hkku0-t8e1",
+      "name": "الشهيد مارمرقس- ريدة",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRQ3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hkrp7-umxz",
+      "name": "الشهيد مارجرجس- بني أحمد الغربية",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG11-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hkxbc-uxwr",
+      "name": "القديسين مكسيموس و دوماديوس- بني أحمد الغربية",
+      "diocese": "إيبارشية المنيا",
+      "code": "STS-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hl6zl-4ups",
+      "name": "الشهيد أبوسيفين- أبو جريد",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF6-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hlcfs-n499",
+      "name": "الأنبا موسى- قرية طيبة",
+      "diocese": "إيبارشية المنيا",
+      "code": "MOS3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hlhmy-624i",
+      "name": "مذبح الثلاث فتيه- الحواصلية",
+      "diocese": "إيبارشية المنيا",
+      "code": "MZB2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hln9a-jca8",
+      "name": "الانبا ميصائيل السائح – بنى أحمد الغربية",
+      "diocese": "إيبارشية المنيا",
+      "code": "MYS-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hlwei-lwrt",
+      "name": "الأنبا كاراس- تله",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRS3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hm8u2-vlxn",
+      "name": "أفابيجول- تله",
+      "diocese": "إيبارشية المنيا",
+      "code": "AFB-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hmdck-5jk9",
+      "name": "الشهيد مارجرجس- صفط الشرقية",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG12-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hmlcq-h22v",
+      "name": "الأنبا برسوم- طهنشا",
+      "diocese": "إيبارشية المنيا",
+      "code": "BRS2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hmre6-zeqn",
+      "name": "الشهيد ماربقطر- طهنشا",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRB2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hmyo3-fdmt",
+      "name": "السيدة العذراء مريم- طوه",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN12-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hn4w8-v5mv",
+      "name": "الشهيد مارجرجس- الشيخ نجيم",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG13-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hnbrj-b3sz",
+      "name": "الملاك و البابا كيرلس- عزبة أسحق برسوم",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRL2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hnhsb-wrg4",
+      "name": "الشهيد أبوسيفين- قرية 8",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF7-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hnpil-n0y8",
+      "name": "القديسين مكسيموس ودوماديوس- قرية 7",
+      "diocese": "إيبارشية المنيا",
+      "code": "STS2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hnukr-qjbw",
+      "name": "القديسة دميانة- السامرية",
+      "diocese": "إيبارشية المنيا",
+      "code": "DMN2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hoghk-qabc",
+      "name": "الشهيد مارمينا- عزبة محجوب",
+      "diocese": "إيبارشية المنيا",
+      "code": "MNA5-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-holfe-6ein",
+      "name": "مذبح الأنبا أنطونيوس- طوخ الخيل",
+      "diocese": "إيبارشية المنيا",
+      "code": "ANT3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hotac-f0tq",
+      "name": "الشهيد مارجرجس- عزبة هنيدي",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG14-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hp075-5p0y",
+      "name": "الشهيد مارمينا- العبيد",
+      "diocese": "إيبارشية المنيا",
+      "code": "MNA6-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hpek7-g7ss",
+      "name": "الشهيد مارجرجس- العبيد",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG15-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hpldv-u864",
+      "name": "السيدة العذراء مريم- أبو يعقوب",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN13-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hpqz5-8edp",
+      "name": "السيدة العذراء مريم- القرايشة",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN14-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hpzfa-ncpt",
+      "name": "الشهيد مارجرجس- الشيخ عبدالرازق",
+      "diocese": "إيبارشية المنيا",
+      "code": "MRG16-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hq5j8-rgmu",
+      "name": "الأنبا بيشوي والأنبا بولا- قرية شاهين",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSH2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hqcdh-jwxb",
+      "name": "الشهيد أبانوب و ونس- ذكي عياد",
+      "diocese": "إيبارشية المنيا",
+      "code": "ABN2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hqkw8-k9m2",
+      "name": "السيدة العذراء مريم والأنبا رويس- بني شيبه",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN15-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hqssa-xbgn",
+      "name": "الشهيد الأمير تادرس الشطبي- صفط الخمار",
+      "diocese": "إيبارشية المنيا",
+      "code": "TDR3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hqyjk-d8v6",
+      "name": "الأنبا كاراس- عزبة سلطان",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRS4-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hr4p3-2j8d",
+      "name": "القديسين أباهور وأبافيس- دمشاو هاشم",
+      "diocese": "إيبارشية المنيا",
+      "code": "STS3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hrasw-lbis",
+      "name": "الثلاث مقارات- طوه",
+      "diocese": "إيبارشية المنيا",
+      "code": "MKR2-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hrjjq-d2oh",
+      "name": "الأنبا أبرام- عزبة الباشا صفط الغربية",
+      "diocese": "إيبارشية المنيا",
+      "code": "ABR3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hrpoq-bynx",
+      "name": "الشهيد أبوسيفين- المرح",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF8-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hrysn-6r1w",
+      "name": "مذبح البابا كيرلس- بشكاتب",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRL3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hs3k7-g9cw",
+      "name": "الشهيدة رفقه وأولادها الخمسة بطوه",
+      "diocese": "إيبارشية المنيا",
+      "code": "RFQ-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hs9vn-e5r9",
+      "name": "العذراء مريم ويوسف النجار- صفط الخمار",
+      "diocese": "إيبارشية المنيا",
+      "code": "VGN16-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hskcg-2n9m",
+      "name": "الشهيد كيرياكوس وأمه يوليطه- التلاية",
+      "diocese": "إيبارشية المنيا",
+      "code": "KYR-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hsuv5-qbdy",
+      "name": "الأنبا صموئيل- عزبة العمدة",
+      "diocese": "إيبارشية المنيا",
+      "code": "SMW-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-ht2xd-7x12",
+      "name": "الشهيدان قزمان و ديمان- الفواخر",
+      "diocese": "إيبارشية المنيا",
+      "code": "SHH-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-ht9ub-k793",
+      "name": "الشهيد أبوسيفين- الشلقامي- صفط الغربية",
+      "diocese": "إيبارشية المنيا",
+      "code": "BSF9-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-htfq0-5xxa",
+      "name": "الأنبا هيرمينا- طوه",
+      "diocese": "إيبارشية المنيا",
+      "code": "HYR-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-htlcg-kn0t",
+      "name": "مذبح البابا كيرلس- عقيله سعد",
+      "diocese": "إيبارشية المنيا",
+      "code": "KRL4-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-htt85-ivb7",
+      "name": "الملاك ميخائيل- أبوحمد- صفط الشرقية",
+      "diocese": "إيبارشية المنيا",
+      "code": "MKL3-MN",
+      "city": "المنيا",
+      "isActive": true
+    },
+    {
+      "id": "ch-hu077-sqo8",
+      "name": "الشهيد مارمينا- خمادة",
+      "diocese": "إيبارشية المنيا",
+      "code": "MNA7-MN",
+      "city": "المنيا",
+      "isActive": true
+    }
+  ],
+  "stages": [
+    {
+      "id": "stg-01",
+      "name": "حضانة",
+      "order": 1,
+      "ageGroup": "3 إلى 5 سنوات",
+      "isActive": true
+    },
+    {
+      "id": "stg-02",
+      "name": "أولى وثانية",
+      "order": 2,
+      "ageGroup": "6 إلى 8 سنوات",
+      "isActive": true
+    },
+    {
+      "id": "stg-03",
+      "name": "ثالثة ورابعة",
+      "order": 3,
+      "ageGroup": "8 إلى 10 سنوات",
+      "isActive": true
+    },
+    {
+      "id": "stg-04",
+      "name": "خامسة وسادسة",
+      "order": 4,
+      "ageGroup": "10 إلى 12 سنة",
+      "isActive": true
+    },
+    {
+      "id": "stg-gs7un-avtd",
+      "name": "إعدادى",
+      "order": 5,
+      "ageGroup": "12 إلى 15 سنة",
+      "isActive": true
+    },
+    {
+      "id": "stg-gsk9k-6csy",
+      "name": "ثانوى",
+      "order": 6,
+      "ageGroup": "15 إلى 18 سنة",
+      "isActive": true
+    },
+    {
+      "id": "stg-gszli-8zcu",
+      "name": "جامعة",
+      "order": 7,
+      "ageGroup": "18 إلى 23 سنة",
+      "isActive": true
+    },
+    {
+      "id": "stg-gt4sc-1d6a",
+      "name": "الخدام واعداد الخدام",
+      "order": 8,
+      "isActive": true
+    },
+    {
+      "id": "stg-gt8x8-bnxc",
+      "name": "خريجين",
+      "order": 9,
+      "isActive": true
+    },
+    {
+      "id": "stg-gtx2d-8wdg",
+      "name": "قانا الجليل",
+      "order": 10,
+      "isActive": true
+    },
+    {
+      "id": "stg-gvtnk-p2t1",
+      "name": "تعليم الكبار",
+      "order": 11,
+      "isActive": true
+    },
+    {
+      "id": "stg-gw5tj-dpqg",
+      "name": "سمعان الشيخ",
+      "order": 12,
+      "isActive": true
+    },
+    {
+      "id": "stg-gtf1o-71py",
+      "name": "ديديموس",
+      "order": 13,
+      "isActive": true
+    },
+    {
+      "id": "stg-gtrzz-r2bg",
+      "name": "ذوى القدرات الخاصة",
+      "order": 14,
+      "isActive": true
+    },
+    {
+      "id": "stg-gvyy6-ezl4",
+      "name": "الصم والبكم",
+      "order": 15,
+      "isActive": true
+    },
+    {
+      "id": "stg-gw9ee-lm8n",
+      "name": "الحرفيون",
+      "order": 16,
+      "isActive": true
+    }
+  ],
+  "competitions": [
+    {
+      "id": "cmp-xfx5d-pawy",
+      "name": "أبحاث",
+      "stageId": "stg-03",
+      "stageIds": [
+        "stg-03",
+        "stg-04",
+        "stg-gs7un-avtd",
+        "stg-gsk9k-6csy",
+        "stg-gszli-8zcu",
+        "stg-gt8x8-bnxc",
+        "stg-gtx2d-8wdg",
+        "stg-gvtnk-p2t1",
+        "stg-gw5tj-dpqg",
+        "stg-gtf1o-71py",
+        "stg-gw9ee-lm8n"
+      ],
+      "type": "judging",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xgch8-jkbk",
+      "name": "أبحاث ميدانية",
+      "stageId": "stg-01",
+      "stageIds": [
+        "stg-01",
+        "stg-gszli-8zcu",
+        "stg-gt8x8-bnxc",
+        "stg-gsk9k-6csy",
+        "stg-gs7un-avtd"
+      ],
+      "type": "judging",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xh8dh-nolh",
+      "name": "أدبية",
+      "stageId": "stg-gtf1o-71py",
+      "stageIds": [
+        "stg-gtf1o-71py",
+        "stg-gtx2d-8wdg",
+        "stg-gvtnk-p2t1",
+        "stg-gw5tj-dpqg",
+        "stg-gw9ee-lm8n",
+        "stg-gt8x8-bnxc",
+        "stg-gszli-8zcu",
+        "stg-gsk9k-6csy",
+        "stg-gs7un-avtd",
+        "stg-04",
+        "stg-03"
+      ],
+      "type": "judging",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xiwsg-77gm",
+      "name": "الكتاب المقدس والمحفوظات",
+      "stageId": "stg-03",
+      "stageIds": [
+        "stg-03",
+        "stg-04",
+        "stg-01",
+        "stg-02"
+      ],
+      "type": "exam",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xjjeg-86fj",
+      "name": "دراسية",
+      "stageId": "stg-01",
+      "stageIds": [
+        "stg-01",
+        "stg-02",
+        "stg-03",
+        "stg-04",
+        "stg-gs7un-avtd",
+        "stg-gsk9k-6csy",
+        "stg-gszli-8zcu",
+        "stg-gt4sc-1d6a",
+        "stg-gt8x8-bnxc",
+        "stg-gtx2d-8wdg",
+        "stg-gvtnk-p2t1",
+        "stg-gw5tj-dpqg",
+        "stg-gw9ee-lm8n"
+      ],
+      "type": "exam",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xk26w-jl6b",
+      "name": "محفوظات",
+      "stageId": "stg-01",
+      "stageIds": [
+        "stg-01",
+        "stg-gs7un-avtd",
+        "stg-gsk9k-6csy"
+      ],
+      "type": "exam",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xkmmw-8w31",
+      "name": "لغة قبطية",
+      "stageId": "stg-01",
+      "stageIds": [
+        "stg-01",
+        "stg-gw9ee-lm8n",
+        "stg-gtx2d-8wdg",
+        "stg-gvtnk-p2t1",
+        "stg-02"
+      ],
+      "type": "exam",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xlcc5-t4g5",
+      "name": "لغة قبطية  مستوى أول",
+      "stageId": "stg-03",
+      "stageIds": [
+        "stg-03",
+        "stg-04",
+        "stg-gs7un-avtd",
+        "stg-gsk9k-6csy",
+        "stg-gszli-8zcu",
+        "stg-gt4sc-1d6a",
+        "stg-gt8x8-bnxc"
+      ],
+      "type": "exam",
+      "maxScore": 100,
+      "isOpen": true
+    },
+    {
+      "id": "cmp-xlu0k-ma7n",
+      "name": "لغة قبطية  مستوى ثانى",
+      "stageId": "stg-03",
+      "stageIds": [
+        "stg-03",
+        "stg-04",
+        "stg-gs7un-avtd",
+        "stg-gsk9k-6csy",
+        "stg-gszli-8zcu",
+        "stg-gt4sc-1d6a",
+        "stg-gt8x8-bnxc"
+      ],
+      "type": "exam",
+      "maxScore": 100,
+      "isOpen": true
+    }
+  ]
 }
