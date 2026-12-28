@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:06:11.937Z",
+  "updatedAt": "2026-12-28T10:12:03.211Z",
   "exams": [
     {
       "id": "exam-2026-283",
@@ -61,8 +61,8 @@
       "showResultImmediately": false,
       "questionsUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/8f2c325745ee2ac39777e55ce0215f735104dcd8/exams/exm-my73qvgm/questions.json",
       "questionsCommitSha": "8f2c325745ee2ac39777e55ce0215f735104dcd8",
-      "questionsSha256": "58b9f5750addb30ef9716a781c57d61aeb5e3125f3a316b6107b20d2d72a1519",
-      "questionsVersion": 4,
+      "questionsSha256": "48e32c0ce44a93345d9d1e9e9e6d11bfdf35e22f5e993d63acfb8fd62cd44b3b",
+      "questionsVersion": 7,
       "questionsCount": 3,
       "trackProgress": "off"
     }
