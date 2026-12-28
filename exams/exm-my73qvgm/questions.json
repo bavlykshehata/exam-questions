@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "examId": "exm-my73qvgm",
+  "title": "محفوظات",
+  "competitionId": "cmp-xiwsg-77gm",
+  "stageId": "stg-01",
+  "stageIds": [
+    "stg-01",
+    "stg-02",
+    "stg-03",
+    "stg-04",
+    "stg-gs7un-avtd",
+    "stg-gsk9k-6csy",
+    "stg-gszli-8zcu",
+    "stg-gt4sc-1d6a",
+    "stg-gt8x8-bnxc",
+    "stg-gtx2d-8wdg",
+    "stg-gvtnk-p2t1",
+    "stg-gw5tj-dpqg",
+    "stg-gtf1o-71py",
+    "stg-gtrzz-r2bg",
+    "stg-gvyy6-ezl4",
+    "stg-gw9ee-lm8n"
+  ],
+  "version": 2,
+  "questionsCount": 3,
+  "updatedAt": "2026-12-28T09:58:16.613Z",
+  "questions": [
+    {
+      "id": "q-my73sqil",
+      "type": "true_false",
+      "prompt": "الله هو يسوع",
+      "points": 10,
+      "order": 1
+    },
+    {
+      "id": "q-my73t69h",
+      "type": "true_false",
+      "prompt": "العذراء مريم ام يوحنا ويسوع",
+      "points": 10,
+      "order": 2
+    },
+    {
+      "id": "q-my73thw5",
+      "type": "true_false",
+      "prompt": "خلق الله العالم فى 6 ايام",
+      "points": 10,
+      "order": 3
+    }
+  ]
+}
