@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T22:58:57.495Z",
+  "updatedAt": "2026-12-28T10:06:11.937Z",
   "exams": [
     {
       "id": "exam-2026-283",
@@ -25,9 +25,45 @@
       "showResultImmediately": true,
       "questionsUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/87367889e39ee0f0a89846017cc479dd879a6c6d/exams/exam-2026-283/questions.json",
       "questionsCommitSha": "87367889e39ee0f0a89846017cc479dd879a6c6d",
-      "questionsSha256": "6357fcd4f138c567685fad5c69beac14f88eb28bc820827e01818ded4f5b442c",
-      "questionsVersion": 2,
+      "questionsSha256": "0c4fa2e8ab95ea1f608288aa3de0411618e17613949094b964f4697746b3587e",
+      "questionsVersion": 4,
       "questionsCount": 2,
+      "trackProgress": "off"
+    },
+    {
+      "id": "exm-my73qvgm",
+      "competitionId": "cmp-xiwsg-77gm",
+      "title": "محفوظات",
+      "stageId": "stg-01",
+      "stageIds": [
+        "stg-01",
+        "stg-02",
+        "stg-03",
+        "stg-04",
+        "stg-gs7un-avtd",
+        "stg-gsk9k-6csy",
+        "stg-gszli-8zcu",
+        "stg-gt4sc-1d6a",
+        "stg-gt8x8-bnxc",
+        "stg-gtx2d-8wdg",
+        "stg-gvtnk-p2t1",
+        "stg-gw5tj-dpqg",
+        "stg-gtf1o-71py",
+        "stg-gtrzz-r2bg",
+        "stg-gvyy6-ezl4",
+        "stg-gw9ee-lm8n"
+      ],
+      "durationMinutes": 30,
+      "shuffleQuestions": true,
+      "allowRetake": true,
+      "prerequisiteExamId": null,
+      "passThresholdPercent": 60,
+      "showResultImmediately": false,
+      "questionsUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/8f2c325745ee2ac39777e55ce0215f735104dcd8/exams/exm-my73qvgm/questions.json",
+      "questionsCommitSha": "8f2c325745ee2ac39777e55ce0215f735104dcd8",
+      "questionsSha256": "58b9f5750addb30ef9716a781c57d61aeb5e3125f3a316b6107b20d2d72a1519",
+      "questionsVersion": 4,
+      "questionsCount": 3,
       "trackProgress": "off"
     }
   ]
