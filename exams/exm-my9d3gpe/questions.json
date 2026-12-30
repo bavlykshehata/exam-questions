@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "examId": "exm-my9d3gpe",
+  "title": "محفوظات",
+  "competitionId": "cmp-xiwsg-77gm",
+  "stageId": "stg-01",
+  "stageIds": [
+    "stg-01",
+    "stg-02",
+    "stg-03",
+    "stg-04",
+    "stg-gs7un-avtd",
+    "stg-gsk9k-6csy",
+    "stg-gszli-8zcu",
+    "stg-gt4sc-1d6a",
+    "stg-gt8x8-bnxc",
+    "stg-gtx2d-8wdg",
+    "stg-gvtnk-p2t1",
+    "stg-gw5tj-dpqg",
+    "stg-gtf1o-71py",
+    "stg-gtrzz-r2bg",
+    "stg-gvyy6-ezl4",
+    "stg-gw9ee-lm8n"
+  ],
+  "version": 2,
+  "questionsCount": 6,
+  "updatedAt": "2026-12-30T00:18:06.752Z",
+  "questionTypeSnapshots": {
+    "matching": {
+      "typeId": "matching",
+      "version": 1,
+      "definition": {
+        "id": "matching",
+        "nameAr": "توصيل (عمودان)",
+        "icon": "GitCompareArrows",
+        "version": 1,
+        "input": "matching",
+        "itemMedia": "mixed",
+        "grading": "pairs",
+        "scoring": {
+          "mode": "per_item"
+        },
+        "options": {
+          "shuffle": true,
+          "maxItems": 12,
+          "maxImages": 8,
+          "instructionsAr": "صل كل عنصر في العمود الأول بما يناسبه في العمود الثاني."
+        },
+        "isCore": true
+      }
+    },
+    "true_false": {
+      "typeId": "true_false",
+      "version": 1,
+      "definition": {
+        "id": "true_false",
+        "nameAr": "صح أو خطأ",
+        "icon": "ToggleLeft",
+        "version": 1,
+        "input": "true_false",
+        "itemMedia": "text",
+        "grading": "exact",
+        "scoring": {
+          "mode": "all_or_nothing"
+        },
+        "options": {
+          "shuffle": false,
+          "maxItems": 2,
+          "maxImages": 0,
+          "instructionsAr": "حدد هل العبارة صحيحة أم خاطئة."
+        },
+        "isCore": true,
+        "isLegacy": true
+      }
+    },
+    "name_the_image": {
+      "typeId": "name_the_image",
+      "version": 1,
+      "definition": {
+        "id": "name_the_image",
+        "nameAr": "اكتب اسم الشكل",
+        "icon": "ImagePlus",
+        "version": 1,
+        "input": "name_the_image",
+        "itemMedia": "image",
+        "grading": "accepted_answers",
+        "scoring": {
+          "mode": "all_or_nothing"
+        },
+        "options": {
+          "shuffle": false,
+          "maxItems": 1,
+          "maxImages": 1,
+          "instructionsAr": "تأمل الصورة ثم اكتب اسم الشكل أو الشخصية."
+        },
+        "isCore": true
+      }
+    },
+    "fill_blank": {
+      "typeId": "fill_blank",
+      "version": 1,
+      "definition": {
+        "id": "fill_blank",
+        "nameAr": "إكمال الفراغ",
+        "icon": "TextCursorInput",
+        "version": 1,
+        "input": "fill_blank",
+        "itemMedia": "text",
+        "grading": "accepted_answers",
+        "scoring": {
+          "mode": "per_item"
+        },
+        "options": {
+          "shuffle": false,
+          "maxItems": 10,
+          "maxImages": 0,
+          "instructionsAr": "أكمل كل فراغ بالإجابة المناسبة."
+        },
+        "isCore": true
+      }
+    },
+    "numeric": {
+      "typeId": "numeric",
+      "version": 1,
+      "definition": {
+        "id": "numeric",
+        "nameAr": "سؤال رقمي",
+        "icon": "Hash",
+        "version": 1,
+        "input": "number_input",
+        "itemMedia": "text",
+        "grading": "numeric_range",
+        "scoring": {
+          "mode": "all_or_nothing"
+        },
+        "options": {
+          "shuffle": false,
+          "maxItems": 1,
+          "maxImages": 0,
+          "instructionsAr": "أدخل الإجابة الرقمية الصحيحة."
+        },
+        "isCore": true
+      }
+    },
+    "short_answer_auto": {
+      "typeId": "short_answer_auto",
+      "version": 1,
+      "definition": {
+        "id": "short_answer_auto",
+        "nameAr": "إجابة قصيرة تلقائية",
+        "icon": "SpellCheck",
+        "version": 1,
+        "input": "text_input",
+        "itemMedia": "text",
+        "grading": "keywords",
+        "scoring": {
+          "mode": "bands"
+        },
+        "options": {
+          "shuffle": false,
+          "maxItems": 10,
+          "maxImages": 0,
+          "instructionsAr": "اكتب إجابة قصيرة تتضمن النقاط الأساسية."
+        },
+        "isCore": true
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "q-my9daun7",
+      "type": "matching",
+      "prompt": "وصل ما ياتى بالمناسب معه",
+      "points": 5,
+      "order": 1,
+      "typeVersion": 1,
+      "options": [
+        {
+          "id": "l-my9d44of",
+          "text": "الله",
+          "column": "left"
+        },
+        {
+          "id": "l-my9d4gfi",
+          "text": "يهوا ",
+          "column": "left"
+        },
+        {
+          "id": "l-my9d4miv",
+          "text": "يهوذا",
+          "column": "left"
+        },
+        {
+          "id": "l-my9d4shi",
+          "text": "بطرس",
+          "column": "left"
+        },
+        {
+          "id": "l-my9d6507",
+          "text": "العذراء",
+          "column": "left"
+        }
+      ],
+      "matchTargets": [
+        {
+          "id": "r-my9d44of",
+          "text": "يسوع"
+        },
+        {
+          "id": "r-my9d4gfi",
+          "text": "المسيح"
+        },
+        {
+          "id": "r-my9d4miv",
+          "text": "خائن"
+        },
+        {
+          "id": "r-my9d4shi",
+          "text": "تلميذ"
+        },
+        {
+          "id": "r-my9d6507",
+          "text": "ام الله"
+        }
+      ]
+    },
+    {
+      "id": "q-my9dbils",
+      "type": "true_false",
+      "prompt": "يهوا و الله",
+      "points": 5,
+      "order": 2,
+      "typeVersion": 1
+    },
+    {
+      "id": "q-my9dckv5",
+      "type": "name_the_image",
+      "prompt": "ما اسم هذا الشكل",
+      "points": 5,
+      "order": 3,
+      "typeVersion": 1,
+      "imageUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/d48a4e89a599d3059cc2fe73d12e0233e64611d2/assets/exm-my9d3gpe/img-8d1bf082d076f0d3a31f1869.webp",
+      "imagePath": "assets/exm-my9d3gpe/img-8d1bf082d076f0d3a31f1869.webp"
+    },
+    {
+      "id": "q-my9ddwt6",
+      "type": "fill_blank",
+      "prompt": "الرَّبُّ ....... فَلاَ يُعْوِزُنِي ......",
+      "points": 5,
+      "order": 4,
+      "typeVersion": 1,
+      "blanks": [
+        {
+          "id": "b-my9ddk31",
+          "label": "فراغ 1"
+        },
+        {
+          "id": "b-my9ddsqo",
+          "label": "فراغ 2"
+        }
+      ]
+    },
+    {
+      "id": "q-my9dfv8p",
+      "type": "numeric",
+      "prompt": "فى مثل 5 الخبزات والسمكتين كم عددد الحضور الذى اشبععهم يسوع",
+      "points": 5,
+      "order": 5,
+      "typeVersion": 1
+    },
+    {
+      "id": "q-my9dh5wi",
+      "type": "short_answer_auto",
+      "prompt": "ما شاهد الاية \n «اَلرَّبُّ نُورِي وَخَلاَصِي، مِمَّنْ أَخَافُ؟ الرَّبُّ حِصْنُ حَيَاتِي، مِمَّنْ أَرْتَعِبُ؟",
+      "points": 5,
+      "order": 6,
+      "typeVersion": 1
+    }
+  ]
+}
