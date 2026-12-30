@@ -1,5 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T00:18:08.504Z",
-  "exams": []
+  "updatedAt": "2026-12-30T00:18:48.642Z",
+  "exams": [
+    {
+      "id": "exm-my9d3gpe",
+      "competitionId": "cmp-xiwsg-77gm",
+      "scope": "competition",
+      "title": "محفوظات",
+      "stageId": "stg-01",
+      "stageIds": [
+        "stg-01",
+        "stg-02",
+        "stg-03",
+        "stg-04",
+        "stg-gs7un-avtd",
+        "stg-gsk9k-6csy",
+        "stg-gszli-8zcu",
+        "stg-gt4sc-1d6a",
+        "stg-gt8x8-bnxc",
+        "stg-gtx2d-8wdg",
+        "stg-gvtnk-p2t1",
+        "stg-gw5tj-dpqg",
+        "stg-gtf1o-71py",
+        "stg-gtrzz-r2bg",
+        "stg-gvyy6-ezl4",
+        "stg-gw9ee-lm8n"
+      ],
+      "durationMinutes": 30,
+      "shuffleQuestions": true,
+      "allowRetake": true,
+      "prerequisiteExamId": null,
+      "passThresholdPercent": 60,
+      "showResultImmediately": false,
+      "questionsUrl": "https://raw.githubusercontent.com/bavlykshehata/exam-questions/67c481e8e4d976797f8005eef5cd80bc9e32c32c/exams/exm-my9d3gpe/questions.json",
+      "questionsCommitSha": "67c481e8e4d976797f8005eef5cd80bc9e32c32c",
+      "questionsSha256": "e7dce1f076689e3a9375eb7fb05462c03db784520d073d5ba6c0be5de40e5b11",
+      "questionsVersion": 2,
+      "questionsCount": 6,
+      "trackProgress": "off"
+    }
+  ]
 }
