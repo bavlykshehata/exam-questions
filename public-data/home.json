@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 17,
-  "publishedAt": "2026-12-31T22:19:23.242Z",
+  "version": 18,
+  "publishedAt": "2026-12-31T22:46:58.367Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -12,6 +12,11 @@
       "order": 0,
       "hero": {
         "imageUrl": "",
+        "crop": {
+          "cropX": 50.9,
+          "cropY": 43.4,
+          "zoom": 1.2
+        },
         "eyebrow": "",
         "title": "اثبتوا في الإيمان",
         "subtitle": "مهرجان الكرازة المرقسية — إيبارشية المنيا وتوابعها",
