@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 16,
-  "publishedAt": "2026-12-31T22:18:26.596Z",
+  "version": 17,
+  "publishedAt": "2026-12-31T22:19:23.242Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -126,10 +126,10 @@
       "order": 0
     },
     {
-      "id": "nav_mybq2kap_5lqv0o",
+      "id": "nav_myc4m6td_v4qr3i",
       "label": "مكتبة PDF",
-      "href": "/books",
-      "external": true,
+      "href": "/p/books",
+      "external": false,
       "visible": true,
       "order": 1
     },
