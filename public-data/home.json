@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "publishedAt": "2026-12-31T16:54:52.910Z",
+  "publishedByName": "Bavly Kamal",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "labelAr": "الغلاف الرئيسي (Hero)",
+      "visible": true,
+      "order": 0,
+      "hero": {
+        "imageUrl": "",
+        "eyebrow": "",
+        "title": "اثبتوا في الإيمان",
+        "subtitle": "مهرجان الكرازة المرقسية — إيبارشية المنيا وتوابعها",
+        "verse": "«اسهروا، اثبتوا في الإيمان، كونوا رجالًا، تقووا» (1 كو 16: 13)",
+        "primaryButton": {
+          "label": "الأخبار والنتائج",
+          "href": "#news-results",
+          "newTab": false
+        },
+        "secondaryButton": {
+          "label": "المركز الإعلامي",
+          "href": "#media-hub",
+          "newTab": false
+        }
+      }
+    },
+    {
+      "id": "stats",
+      "type": "stats",
+      "labelAr": "الإحصائيات",
+      "visible": true,
+      "order": 1,
+      "stats": {
+        "items": [
+          {
+            "id": "st_stages",
+            "label": "مراحل معتمدة",
+            "mode": "stages"
+          },
+          {
+            "id": "st_churches",
+            "label": "كنائس مشاركة",
+            "mode": "churches"
+          },
+          {
+            "id": "st_comps",
+            "label": "مسابقة مفتوحة",
+            "mode": "competitions"
+          },
+          {
+            "id": "st_parts",
+            "label": "متسابق مسجّل",
+            "mode": "participants"
+          }
+        ]
+      }
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "labelAr": "الأخبار والنتائج",
+      "visible": true,
+      "order": 2,
+      "news": {
+        "title": "الأخبار والنتائج",
+        "maxItems": 9,
+        "showFilterTabs": true
+      }
+    },
+    {
+      "id": "media",
+      "type": "media_hub",
+      "labelAr": "المركز الإعلامي",
+      "visible": true,
+      "order": 3,
+      "mediaHub": {
+        "title": "المركز الإعلامي",
+        "subtitle": "أرشيف الوسائط والمحتوى التعليمي"
+      }
+    },
+    {
+      "id": "sec_live_mybt0jl8_m6vjlt",
+      "type": "live",
+      "labelAr": "البث المباشر",
+      "visible": true,
+      "order": 4,
+      "live": {
+        "title": "البث المباشر لحفل مهرجان الكرازة",
+        "url": "",
+        "isLiveNow": false,
+        "startsAtIso": null,
+        "fallbackText": "لا يوجد بث مباشر حاليًا. ترقّبوا المواعيد القادمة عبر صفحة المهرجان.",
+        "placement": "replace_hero"
+      }
+    }
+  ],
+  "navItems": [
+    {
+      "id": "nav_news",
+      "label": "الأخبار والنتائج",
+      "href": "/#news-results",
+      "external": false,
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "nav_media",
+      "label": "المركز الإعلامي",
+      "href": "/#media-hub",
+      "external": false,
+      "visible": true,
+      "order": 1
+    }
+  ]
+}
