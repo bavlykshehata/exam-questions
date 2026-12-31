@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 7,
-  "publishedAt": "2026-12-31T17:36:55.957Z",
+  "version": 8,
+  "publishedAt": "2026-12-31T17:42:39.924Z",
   "pages": [
     {
       "id": "page_mybq0bxt_c5enne",
@@ -30,6 +30,31 @@
         }
       ],
       "updatedAt": "2026-12-31T15:34:41.770Z"
+    },
+    {
+      "id": "page_mybqf2z5_li0lvz",
+      "slug": "live",
+      "routeMode": "live",
+      "title": "Live",
+      "visible": true,
+      "sections": [
+        {
+          "id": "sec_live_mybqf77s_4660ms",
+          "type": "live",
+          "labelAr": "البث المباشر",
+          "visible": true,
+          "order": 0,
+          "live": {
+            "title": "البث المباشر لحفل مهرجان الكرازة",
+            "url": "",
+            "isLiveNow": true,
+            "startsAtIso": null,
+            "fallbackText": "لا يوجد بث مباشر حاليًا. ",
+            "placement": "below_hero"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-31T15:42:23.423Z"
     }
   ]
 }
