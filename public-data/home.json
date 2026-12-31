@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 11,
-  "publishedAt": "2026-12-31T17:45:43.296Z",
+  "version": 12,
+  "publishedAt": "2026-12-31T17:47:09.199Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -90,7 +90,7 @@
       "order": 4,
       "live": {
         "title": "البث المباشر لحفل مهرجان الكرازة",
-        "url": "",
+        "url": "https://www.facebook.com/reel/823624689989474",
         "isLiveNow": false,
         "startsAtIso": null,
         "fallbackText": "لا يوجد بث مباشر حاليًا. ترقّبوا المواعيد القادمة عبر صفحة المهرجان.",
