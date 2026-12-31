@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "publishedAt": "2026-12-31T16:54:52.910Z",
+  "categories": [
+    {
+      "id": "intro",
+      "label": "المقدمة",
+      "description": "تعريف بالموسم والشعار السنوي",
+      "order": 0,
+      "visible": true,
+      "items": []
+    },
+    {
+      "id": "hymn",
+      "label": "الألحان",
+      "description": "التسجيلات والألحان الكنسية",
+      "order": 1,
+      "visible": true,
+      "items": []
+    },
+    {
+      "id": "photo",
+      "label": "الصور",
+      "description": "ألبومات وصور الفعاليات",
+      "order": 2,
+      "visible": true,
+      "items": []
+    },
+    {
+      "id": "video",
+      "label": "الفيديوهات",
+      "description": "فيديوهات ومقاطع يوتيوب للمهرجان",
+      "order": 3,
+      "visible": true,
+      "items": []
+    }
+  ]
+}
