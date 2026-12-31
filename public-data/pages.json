@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 11,
-  "publishedAt": "2026-12-31T17:45:43.296Z",
+  "version": 12,
+  "publishedAt": "2026-12-31T17:47:09.199Z",
   "pages": [
     {
       "id": "page_mybq0bxt_c5enne",
@@ -50,11 +50,11 @@
             "isLiveNow": true,
             "startsAtIso": null,
             "fallbackText": "لا يوجد بث مباشر حاليًا. ",
-            "placement": "top_banner"
+            "placement": "live_page_only"
           }
         }
       ],
-      "updatedAt": "2026-12-31T15:45:40.065Z"
+      "updatedAt": "2026-12-31T15:46:55.624Z"
     }
   ]
 }
