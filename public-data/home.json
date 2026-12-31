@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 8,
-  "publishedAt": "2026-12-31T17:42:39.924Z",
+  "version": 9,
+  "publishedAt": "2026-12-31T17:43:26.907Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -118,9 +118,9 @@
   ],
   "navItems": [
     {
-      "id": "nav_news",
-      "label": "الأخبار والنتائج",
-      "href": "/#news-results",
+      "id": "nav_mybqgxhc_kjy2o9",
+      "label": "بث مباشر",
+      "href": "/live",
       "external": false,
       "visible": true,
       "order": 0
@@ -134,12 +134,20 @@
       "order": 1
     },
     {
+      "id": "nav_news",
+      "label": "الأخبار والنتائج",
+      "href": "/#news-results",
+      "external": false,
+      "visible": true,
+      "order": 2
+    },
+    {
       "id": "nav_media",
       "label": "المركز الإعلامي",
       "href": "/#media-hub",
       "external": false,
       "visible": true,
-      "order": 2
+      "order": 3
     }
   ]
 }
