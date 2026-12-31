@@ -1,6 +1,35 @@
 {
   "schemaVersion": 1,
-  "version": 3,
-  "publishedAt": "2026-12-31T17:26:20.250Z",
-  "pages": []
+  "version": 4,
+  "publishedAt": "2026-12-31T17:31:09.629Z",
+  "pages": [
+    {
+      "id": "page_mybq0bxt_c5enne",
+      "slug": "books",
+      "routeMode": "custom",
+      "title": "مكتبة الكتب الدراسية",
+      "visible": true,
+      "sections": [
+        {
+          "id": "sec_books_library_mybq0uvt_17rkk1",
+          "type": "books_library",
+          "labelAr": "مكتبة الكتب (درايف)",
+          "visible": true,
+          "order": 0,
+          "booksLibrary": {
+            "title": "مكتبة الكتب الدراسية",
+            "subtitle": "كتب ومذكرات المهرجان بصيغة PDF — قراءة مباشرة أو تحميل",
+            "folderInput": "https://drive.google.com/drive/folders/1cGB2nqXh_Gjw--0L54ruJfn1fFsg0xXY?usp=sharing",
+            "folderId": "1cGB2nqXh_Gjw--0L54ruJfn1fFsg0xXY",
+            "useFallbackEmbed": false,
+            "lastSyncedAt": "2026-12-31T17:31:06.465Z",
+            "bookCount": 116,
+            "truncated": false,
+            "defaultSort": "name"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-31T15:31:08.446Z"
+    }
+  ]
 }
