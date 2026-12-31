@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 9,
-  "publishedAt": "2026-12-31T17:43:26.907Z",
+  "version": 10,
+  "publishedAt": "2026-12-31T17:45:15.226Z",
   "pages": [
     {
       "id": "page_mybq0bxt_c5enne",
@@ -46,7 +46,7 @@
           "order": 0,
           "live": {
             "title": "البث المباشر لحفل مهرجان الكرازة",
-            "url": "",
+            "url": "https://www.facebook.com/reel/823624689989474",
             "isLiveNow": true,
             "startsAtIso": null,
             "fallbackText": "لا يوجد بث مباشر حاليًا. ",
@@ -54,7 +54,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31T15:42:23.423Z"
+      "updatedAt": "2026-12-31T15:45:08.753Z"
     }
   ]
 }
