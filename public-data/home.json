@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 6,
-  "publishedAt": "2026-12-31T17:34:46.352Z",
+  "version": 7,
+  "publishedAt": "2026-12-31T17:36:55.957Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -127,7 +127,7 @@
     },
     {
       "id": "nav_mybq2kap_5lqv0o",
-      "label": "مكتبة الكتب",
+      "label": "مكتبة PDF",
       "href": "https://mahrganelminia.ai.studio/p/books",
       "external": true,
       "visible": true,
