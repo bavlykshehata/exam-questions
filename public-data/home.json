@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "publishedAt": "2026-12-31T17:31:09.629Z",
+  "version": 5,
+  "publishedAt": "2026-12-31T17:32:19.091Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -101,7 +101,7 @@
       "id": "sec_books_library_mybttc3x_ao7sx6",
       "type": "books_library",
       "labelAr": "مكتبة الكتب (درايف)",
-      "visible": true,
+      "visible": false,
       "order": 5,
       "booksLibrary": {
         "title": "مكتبة الكتب الدراسية",
@@ -126,12 +126,20 @@
       "order": 0
     },
     {
+      "id": "nav_mybq2kap_5lqv0o",
+      "label": "مكتبة الكتب",
+      "href": "https://mahrganelminia.ai.studio/p/books",
+      "external": true,
+      "visible": true,
+      "order": 1
+    },
+    {
       "id": "nav_media",
       "label": "المركز الإعلامي",
       "href": "/#media-hub",
       "external": false,
       "visible": true,
-      "order": 1
+      "order": 2
     }
   ]
 }
