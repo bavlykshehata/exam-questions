@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 1,
-  "publishedAt": "2026-12-31T16:54:52.910Z",
+  "version": 2,
+  "publishedAt": "2026-12-31T17:17:53.116Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -95,6 +95,24 @@
         "startsAtIso": null,
         "fallbackText": "لا يوجد بث مباشر حاليًا. ترقّبوا المواعيد القادمة عبر صفحة المهرجان.",
         "placement": "replace_hero"
+      }
+    },
+    {
+      "id": "sec_books_library_mybttc3x_ao7sx6",
+      "type": "books_library",
+      "labelAr": "مكتبة الكتب (درايف)",
+      "visible": true,
+      "order": 5,
+      "booksLibrary": {
+        "title": "مكتبة الكتب الدراسية",
+        "subtitle": "كتب ومذكرات المهرجان بصيغة PDF — قراءة مباشرة أو تحميل",
+        "folderInput": "",
+        "folderId": "",
+        "useFallbackEmbed": false,
+        "lastSyncedAt": null,
+        "bookCount": 0,
+        "truncated": false,
+        "defaultSort": "name"
       }
     }
   ],
