@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 2,
-  "publishedAt": "2026-12-31T17:17:53.116Z",
+  "version": 3,
+  "publishedAt": "2026-12-31T17:26:20.250Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -106,11 +106,11 @@
       "booksLibrary": {
         "title": "مكتبة الكتب الدراسية",
         "subtitle": "كتب ومذكرات المهرجان بصيغة PDF — قراءة مباشرة أو تحميل",
-        "folderInput": "",
-        "folderId": "",
+        "folderInput": "https://drive.google.com/drive/folders/1cGB2nqXh_Gjw--0L54ruJfn1fFsg0xXY?usp=sharing",
+        "folderId": "1cGB2nqXh_Gjw--0L54ruJfn1fFsg0xXY",
         "useFallbackEmbed": false,
-        "lastSyncedAt": null,
-        "bookCount": 0,
+        "lastSyncedAt": "2026-12-31T17:26:12.825Z",
+        "bookCount": 116,
         "truncated": false,
         "defaultSort": "name"
       }
