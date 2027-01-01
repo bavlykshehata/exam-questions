@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 18,
-  "publishedAt": "2026-12-31T22:46:58.367Z",
+  "version": 19,
+  "publishedAt": "2027-01-01T16:10:10.392Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -103,11 +103,23 @@
       }
     },
     {
+      "id": "sec_active_tournaments_myd6uyo6_9adush",
+      "type": "active_tournaments",
+      "labelAr": "الدورات الجارية (مباشر)",
+      "visible": true,
+      "order": 5,
+      "activeTournaments": {
+        "title": "الدورات الجارية",
+        "subtitle": "تابع النتائج والترتيب المباشر للبطولات المتاحة الآن",
+        "maxItems": 6
+      }
+    },
+    {
       "id": "sec_books_library_mybttc3x_ao7sx6",
       "type": "books_library",
       "labelAr": "مكتبة الكتب (درايف)",
       "visible": false,
-      "order": 5,
+      "order": 6,
       "booksLibrary": {
         "title": "مكتبة الكتب الدراسية",
         "subtitle": "كتب ومذكرات المهرجان بصيغة PDF — قراءة مباشرة أو تحميل",
