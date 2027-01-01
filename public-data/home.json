@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 19,
-  "publishedAt": "2027-01-01T16:10:10.392Z",
+  "version": 20,
+  "publishedAt": "2027-01-01T16:13:54.038Z",
   "publishedByName": "Bavly Kamal",
   "sections": [
     {
@@ -65,11 +65,38 @@
       }
     },
     {
+      "id": "sec_active_tournaments_myd6uyo6_9adush",
+      "type": "active_tournaments",
+      "labelAr": "الدورات الجارية (مباشر)",
+      "visible": true,
+      "order": 2,
+      "activeTournaments": {
+        "title": "الدورات الجارية",
+        "subtitle": "تابع النتائج والترتيب المباشر للبطولات المتاحة الآن",
+        "maxItems": 6
+      }
+    },
+    {
+      "id": "sec_live_mybt0jl8_m6vjlt",
+      "type": "live",
+      "labelAr": "البث المباشر",
+      "visible": true,
+      "order": 3,
+      "live": {
+        "title": "البث المباشر لحفل مهرجان الكرازة",
+        "url": "https://www.facebook.com/reel/823624689989474",
+        "isLiveNow": false,
+        "startsAtIso": null,
+        "fallbackText": "لا يوجد بث مباشر حاليًا. ترقّبوا المواعيد القادمة عبر صفحة المهرجان.",
+        "placement": "replace_hero"
+      }
+    },
+    {
       "id": "news",
       "type": "news",
       "labelAr": "الأخبار والنتائج",
       "visible": true,
-      "order": 2,
+      "order": 4,
       "news": {
         "title": "الأخبار والنتائج",
         "maxItems": 9,
@@ -81,37 +108,10 @@
       "type": "media_hub",
       "labelAr": "المركز الإعلامي",
       "visible": true,
-      "order": 3,
+      "order": 5,
       "mediaHub": {
         "title": "المركز الإعلامي",
         "subtitle": "أرشيف الوسائط والمحتوى التعليمي"
-      }
-    },
-    {
-      "id": "sec_live_mybt0jl8_m6vjlt",
-      "type": "live",
-      "labelAr": "البث المباشر",
-      "visible": true,
-      "order": 4,
-      "live": {
-        "title": "البث المباشر لحفل مهرجان الكرازة",
-        "url": "https://www.facebook.com/reel/823624689989474",
-        "isLiveNow": false,
-        "startsAtIso": null,
-        "fallbackText": "لا يوجد بث مباشر حاليًا. ترقّبوا المواعيد القادمة عبر صفحة المهرجان.",
-        "placement": "replace_hero"
-      }
-    },
-    {
-      "id": "sec_active_tournaments_myd6uyo6_9adush",
-      "type": "active_tournaments",
-      "labelAr": "الدورات الجارية (مباشر)",
-      "visible": true,
-      "order": 5,
-      "activeTournaments": {
-        "title": "الدورات الجارية",
-        "subtitle": "تابع النتائج والترتيب المباشر للبطولات المتاحة الآن",
-        "maxItems": 6
       }
     },
     {
